@@ -78,7 +78,6 @@ Choose the GUI package for the desktop app. Choose the CLI package for terminal 
 | Package | Asset |
 | --- | --- |
 | Runtime package | [`sealsuite-1.9.32-1-x86_64.pkg.tar.zst`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/sealsuite-1.9.32-1-x86_64.pkg.tar.zst) |
-| Debug package | [`sealsuite-debug-1.9.32-1-x86_64.pkg.tar.zst`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/sealsuite-debug-1.9.32-1-x86_64.pkg.tar.zst) |
 
 ## Run SealSuite
 

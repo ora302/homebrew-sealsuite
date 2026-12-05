@@ -16,6 +16,8 @@ jobs:
         run: brew update
       - name: register checkout as tap
         run: brew tap --custom-remote ora302/sealsuite "$GITHUB_WORKSPACE"
+      - name: trust tap
+        run: brew trust ora302/sealsuite
       - name: style formula
         run: brew style ora302/sealsuite/sealsuite
       - name: audit formula

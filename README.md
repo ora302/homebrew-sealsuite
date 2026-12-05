@@ -81,7 +81,7 @@ Choose the GUI package for the desktop app. Choose the CLI package for terminal 
 
 ## Run SealSuite
 
-Extract the archive and keep `config.json` beside the `SealSuite/` directory. Run the executable inside `SealSuite/`; keep `_internal/` next to it.
+CLI packages use an onedir bundle: extract the archive and keep `config.json` beside the `SealSuite/` directory. Run the executable inside `SealSuite/`; keep `_internal/` next to it.
 
 macOS or Linux:
 
@@ -94,6 +94,8 @@ Windows PowerShell:
 ```powershell
 .\SealSuite\SealSuite.exe .\config.json
 ```
+
+GUI packages keep their existing archive layout: open `SealSuite.app` on macOS, or run the `SealSuite` executable from the GUI archive on Linux and Windows.
 
 The GUI relaunches only its tunnel helper with administrator privileges when WireGuard or DNS setup needs system networking access. The CLI relaunches with root or administrator privileges when required.
 

@@ -47,9 +47,9 @@ Service logs:
 
 ## Latest release
 
-Latest version: `v1.9.32`
+Latest version: `v1.10.0`
 
-Release page: https://github.com/ora302/homebrew-sealsuite/releases/tag/v1.9.32
+Release page: https://github.com/ora302/homebrew-sealsuite/releases/tag/v1.10.0
 
 All releases: https://github.com/ora302/homebrew-sealsuite/releases
 
@@ -61,38 +61,38 @@ Choose the GUI package for the desktop app. Choose the CLI package for terminal 
 
 | Platform | CPU | Asset |
 | --- | --- | --- |
-| Linux | amd64 | [`SealSuite-GUI-v1.9.32-linux-amd64.tar.xz`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/SealSuite-GUI-v1.9.32-linux-amd64.tar.xz) |
-| macOS | Apple Silicon | [`SealSuite-GUI-v1.9.32-macos-arm64.tar.xz`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/SealSuite-GUI-v1.9.32-macos-arm64.tar.xz) |
-| Windows | amd64 | [`SealSuite-GUI-v1.9.32-windows-amd64.zip`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/SealSuite-GUI-v1.9.32-windows-amd64.zip) |
+| Linux | amd64 | [`SealSuite-GUI-v1.10.0-linux-amd64.tar.xz`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-GUI-v1.10.0-linux-amd64.tar.xz) |
+| macOS | Apple Silicon | [`SealSuite-GUI-v1.10.0-macos-arm64.tar.xz`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-GUI-v1.10.0-macos-arm64.tar.xz) |
+| Windows | amd64 | [`SealSuite-GUI-v1.10.0-windows-amd64.zip`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-GUI-v1.10.0-windows-amd64.zip) |
 
 ### CLI packages
 
 | Platform | CPU | Asset |
 | --- | --- | --- |
-| Linux | amd64 | [`SealSuite-CLI-v1.9.32-linux-amd64.tar.xz`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/SealSuite-CLI-v1.9.32-linux-amd64.tar.xz) |
-| macOS | Apple Silicon | [`SealSuite-CLI-v1.9.32-macos-arm64.tar.xz`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/SealSuite-CLI-v1.9.32-macos-arm64.tar.xz) |
-| Windows | amd64 | [`SealSuite-CLI-v1.9.32-windows-amd64.zip`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/SealSuite-CLI-v1.9.32-windows-amd64.zip) |
+| Linux | amd64 | [`SealSuite-CLI-v1.10.0-linux-amd64.tar.xz`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-CLI-v1.10.0-linux-amd64.tar.xz) |
+| macOS | Apple Silicon | [`SealSuite-CLI-v1.10.0-macos-arm64.tar.xz`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-CLI-v1.10.0-macos-arm64.tar.xz) |
+| Windows | amd64 | [`SealSuite-CLI-v1.10.0-windows-amd64.zip`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-CLI-v1.10.0-windows-amd64.zip) |
 
 ### Arch Linux package
 
 | Package | Asset |
 | --- | --- |
-| Runtime package | [`sealsuite-1.9.32-1-x86_64.pkg.tar.zst`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/sealsuite-1.9.32-1-x86_64.pkg.tar.zst) |
+| Runtime package | [`sealsuite-1.10.0-1-x86_64.pkg.tar.zst`](https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/sealsuite-1.10.0-1-x86_64.pkg.tar.zst) |
 
 ## Run SealSuite
 
-Extract the archive and keep `config.json` beside the binary.
+Extract the archive and keep `config.json` beside the `SealSuite/` directory. Run the executable inside `SealSuite/`; keep `_internal/` next to it.
 
 macOS or Linux:
 
 ```bash
-./SealSuite ./config.json
+./SealSuite/SealSuite ./config.json
 ```
 
 Windows PowerShell:
 
 ```powershell
-.\SealSuite.exe .\config.json
+.\SealSuite\SealSuite.exe .\config.json
 ```
 
 The GUI relaunches only its tunnel helper with administrator privileges when WireGuard or DNS setup needs system networking access. The CLI relaunches with root or administrator privileges when required.

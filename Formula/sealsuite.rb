@@ -4,14 +4,15 @@
 class Sealsuite < Formula
   desc "VPN client with userspace SOCKS5 mode"
   homepage "https://github.com/ora302/homebrew-sealsuite"
-  url "https://github.com/ora302/homebrew-sealsuite/releases/download/v1.9.32/SealSuite-CLI-v1.9.32-macos-arm64.tar.xz"
-  sha256 "e97afca9b6d4e5cfaac7b8eda4c61d7e4c4fc55d0aa823a1c03d8f0421007b0c"
+  url "https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-CLI-v1.10.0-macos-arm64.tar.xz"
+  sha256 "a872286a39421f74e93e2dde4f4fade950802e8cf80688bbd414f857f9f8816b"
 
   depends_on arch: :arm64
   depends_on :macos
 
   def install
-    bin.install "SealSuite"
+    libexec.install "SealSuite"
+    bin.install_symlink libexec/"SealSuite/SealSuite"
     (etc/"sealsuite").install "config.json" => "config.json.release-example"
     (buildpath/"config.json.example").write <<~JSON
       {

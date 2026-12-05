@@ -25,7 +25,7 @@ class Sealsuite < Formula
         "username": "your_name",
         "password": "your_pass",
         "platform": "ldap",
-        "socks5_listen": "127.0.0.1.10.1"
+        "socks5_listen": "127.0.0.1:1080"
       }
     JSON
     (etc/"sealsuite").install "config.json.example"

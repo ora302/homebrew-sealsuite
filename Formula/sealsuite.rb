@@ -10,10 +10,10 @@ class Sealsuite < Formula
   # PyInstaller's onedir bundle uses @rpath IDs for its bundled dylibs.
   # Let Homebrew preserve them instead of rewriting IDs inside libwg.dylib,
   # whose Go linker output has no spare Mach-O header padding.
-  preserve_rpath
-
   depends_on arch: :arm64
   depends_on :macos
+
+  preserve_rpath
 
   def install
     libexec.install "SealSuite"

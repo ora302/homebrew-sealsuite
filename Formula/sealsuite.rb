@@ -7,6 +7,11 @@ class Sealsuite < Formula
   url "https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-CLI-v1.10.0-macos-arm64.tar.xz"
   sha256 "a872286a39421f74e93e2dde4f4fade950802e8cf80688bbd414f857f9f8816b"
 
+  # PyInstaller's onedir bundle uses @rpath IDs for its bundled dylibs.
+  # Let Homebrew preserve them instead of rewriting IDs inside libwg.dylib,
+  # whose Go linker output has no spare Mach-O header padding.
+  preserve_rpath
+
   depends_on arch: :arm64
   depends_on :macos
 

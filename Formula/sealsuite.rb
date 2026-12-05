@@ -4,8 +4,8 @@
 class Sealsuite < Formula
   desc "VPN client with userspace SOCKS5 mode"
   homepage "https://github.com/ora302/homebrew-sealsuite"
-  url "https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.0/SealSuite-CLI-v1.10.0-macos-arm64.tar.xz"
-  sha256 "a872286a39421f74e93e2dde4f4fade950802e8cf80688bbd414f857f9f8816b"
+  url "https://github.com/ora302/homebrew-sealsuite/releases/download/v1.10.1/SealSuite-CLI-v1.10.1-macos-arm64.tar.xz"
+  sha256 "f8564104d07d065747619c8d0117215d1263d47d80bcc27638ffca784990acd7"
 
   # PyInstaller's onedir bundle uses @rpath IDs for its bundled dylibs.
   # Let Homebrew preserve them instead of rewriting IDs inside libwg.dylib,
@@ -25,7 +25,7 @@ class Sealsuite < Formula
         "username": "your_name",
         "password": "your_pass",
         "platform": "ldap",
-        "socks5_listen": "127.0.0.1:1080"
+        "socks5_listen": "127.0.0.1.10.1"
       }
     JSON
     (etc/"sealsuite").install "config.json.example"
